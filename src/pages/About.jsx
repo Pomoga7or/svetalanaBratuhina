@@ -2,13 +2,13 @@ import authorPhoto from '../assets/author.jpg';
 import starsImg from '../assets/stars.png';
 
 // Массив логотипов клиентов / партнеров в футере
-import partner1 from '../assets/partners/БуксМАрт.jpg';
-import partner2 from '../assets/partners/Издательский дом Мещерякова.png';
-import partner3 from '../assets/partners/РМК Благотворительный фонд.jpg';
-import partner4 from '../assets/partners/РМК.png';
-import partner5 from '../assets/partners/Розовый жираф.jpg';
-import partner6 from '../assets/partners/Сноб.png';
-import partner7 from '../assets/partners/Это Кавказ.png';
+import partner1 from '../assets/partners/bukskmart.jpg';
+import partner2 from '../assets/partners/meshcheryakov.png';
+import partner3 from '../assets/partners/rmk-fund.jpg';
+import partner4 from '../assets/partners/rmk.png';
+import partner5 from '../assets/partners/rozovyy-zhiraf.jpg';
+import partner6 from '../assets/partners/snob.png';
+import partner7 from '../assets/partners/eto-kavkaz.png';
 
 const partners = [partner1, partner2, partner3, partner4, partner5, partner6, partner7];
 
